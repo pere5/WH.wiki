@@ -1,3 +1,3 @@
-https://medium.com/top-stories
-http://javascriptweekly.com/
-https://usepanda.com/app/#/
+https://medium.com/top-stories <br />
+http://javascriptweekly.com/ <br />
+https://usepanda.com/app/#/ <br />
